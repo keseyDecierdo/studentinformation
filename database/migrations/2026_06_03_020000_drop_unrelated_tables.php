@@ -16,7 +16,6 @@ return new class extends Migration
         Schema::dropIfExists('job_batches');
         Schema::dropIfExists('jobs');
         Schema::dropIfExists('password_reset_tokens');
-        Schema::dropIfExists('sessions');
         Schema::dropIfExists('studentmodels');
         Schema::dropIfExists('users');
     }
