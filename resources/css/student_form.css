@@ -73,7 +73,7 @@ label {
 
 input,
 select {
-    width: 100%;
+    width: 90%;
     min-height: 48px;
     border-radius: 14px;
     border: 1px solid #e2e8f0;
